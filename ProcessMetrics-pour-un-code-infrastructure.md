@@ -1,5 +1,3 @@
-# ProcessMetrics pour un code infrastructure
-
 ## Métriques
 Ci-dessous les principales métriques calculées par la classe `ProcessMetrics` :
 
